@@ -1,0 +1,119 @@
+{% extends "portfolio/base.html" %}
+{% load static %}
+
+{% block content %}
+<section class="hero" id="home">
+  <div class="hero-row">
+    <div class="hero-text">
+      <p class="eyebrow reveal-up">Python Full Stack Developer &middot; Generative AI</p>
+      <h1 class="hero-name" data-split>Durga Sravan Kumar Reddy Basireddy</h1>
+      <p class="lead reveal-up">I build Django and Flask web apps, machine learning products and GenAI tools like RAG chatbots. Final-year AI and Data Science engineer at Vel Tech University, Chennai.</p>
+      <div class="cta reveal-up">
+        <a class="btn magnetic" href="#projects">View Work</a>
+        <a class="btn ghost magnetic" href="#contact">Let's Talk</a>
+      </div>
+    </div>
+    <div class="photo-wrap reveal-scale">
+      <div class="photo-frame" data-tilt>
+        <img src="{% static 'portfolio/img/photo.jpg' %}" alt="Portrait of Durga Sravan Kumar Reddy Basireddy">
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span></span>Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Django</span><span>Flask</span><span>LangChain</span><span>RAG</span><span>FAISS</span><span>Power BI</span><span>Scikit-learn</span><span>Python</span><span>SQL</span><span>Streamlit</span>
+    <span>Django</span><span>Flask</span><span>LangChain</span><span>RAG</span><span>FAISS</span><span>Power BI</span><span>Scikit-learn</span><span>Python</span><span>SQL</span><span>Streamlit</span>
+  </div>
+</div>
+
+<section id="about" class="section">
+  <p class="kicker reveal-up">01 / About</p>
+  <h2 class="section-title" data-split>Building intelligent products, one line of code at a time.</h2>
+  <p class="about-text reveal-up">I work across the full stack: Django and Flask backends, data pipelines, machine learning models and GenAI applications. I have built a RAG chatbot with LangChain, FAISS and Hugging Face embeddings, and I turn business data into Power BI dashboards that drive decisions. Looking for a Data Analyst, Junior Data Scientist or Python/GenAI role.</p>
+</section>
+
+{% if experiences %}
+<section id="experience" class="section">
+  <p class="kicker reveal-up">02 / Experience</p>
+  <h2 class="section-title" data-split>Where I have worked.</h2>
+  <div class="timeline">
+    <div class="timeline-line"></div>
+    {% for job in experiences %}
+    <div class="job reveal-up">
+      <span class="dot"></span>
+      <p class="meta">{{ job.period }}{% if job.location %} &middot; {{ job.location }}{% endif %}</p>
+      <h3>{{ job.role }}</h3>
+      <p class="company">{{ job.company }}</p>
+      <ul>
+        {% for line in job.highlight_list %}<li>{{ line }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section id="projects" class="section">
+  <p class="kicker reveal-up">03 / Projects</p>
+  <h2 class="section-title" data-split>Selected work.</h2>
+  <div class="cards">
+    {% for project in projects %}
+    <article class="card reveal-up" data-tilt>
+      <div class="card-glow"></div>
+      {% if project.period %}<p class="meta">{{ project.period }}</p>{% endif %}
+      <h3>{{ project.title }}</h3>
+      <p>{{ project.description }}</p>
+      <div class="tags">
+        {% for t in project.tech_list %}<span class="tag">{{ t }}</span>{% endfor %}
+      </div>
+      {% if project.github_url %}<a class="card-link" href="{{ project.github_url }}" target="_blank" rel="noopener">View code &rarr;</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <p class="kicker reveal-up">04 / Skills</p>
+  <h2 class="section-title" data-split>Tools of the trade.</h2>
+  <div class="skill-grid">
+    {% for group in skill_groups %}
+    <div class="skill-group reveal-up">
+      <h3>{{ group.name }}</h3>
+      <div class="skills">
+        {% for skill in group.skill_list %}<span>{{ skill }}</span>{% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% if educations %}
+<section id="education" class="section">
+  <p class="kicker reveal-up">05 / Education</p>
+  <h2 class="section-title" data-split>Learning never stops.</h2>
+  <div class="cards">
+    {% for item in educations %}
+    <article class="card reveal-up" data-tilt>
+      <div class="card-glow"></div>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.institution }}{% if item.period %} &middot; {{ item.period }}{% endif %}{% if item.detail %} &middot; {{ item.detail }}{% endif %}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section id="contact" class="section contact">
+  <p class="kicker reveal-up">06 / Contact</p>
+  <h2 class="section-title big" data-split>Let's build something smart.</h2>
+  <p class="lead reveal-up">Open to Data Analyst, Junior Data Scientist and Python/GenAI roles.</p>
+  <div class="cta reveal-up">
+    <a class="btn magnetic" href="mailto:{{ contact_email }}">Email Me</a>
+    <a class="btn ghost magnetic" href="{{ linkedin_url }}" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost magnetic" href="{{ github_url }}" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Durga Sravan Kumar Reddy Basireddy | Python Full Stack and GenAI</title>
+<meta name="description" content="Portfolio of Durga Sravan Kumar Reddy Basireddy, Python Full Stack Developer and Generative AI engineer.">
+<link rel="stylesheet" href="{% static 'portfolio/css/style.css' %}">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<nav class="nav" id="nav">
+  <a href="#home" class="logo">DSB<span>.</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">◐</button>
+</nav>
+
+<main>
+{% block content %}{% endblock %}
+</main>
+
+<footer>&copy; {% now "Y" %} Durga Sravan Kumar Reddy Basireddy &middot; Built with Django, Three.js and GSAP</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="{% static 'portfolio/js/hero.js' %}"></script>
+<script src="{% static 'portfolio/js/motion.js' %}"></script>
+</body>
+</html>

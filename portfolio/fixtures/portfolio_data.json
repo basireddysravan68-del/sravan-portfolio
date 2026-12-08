@@ -1,0 +1,28 @@
+[
+  {"model": "portfolio.experience", "pk": 1, "fields": {
+    "role": "Python Full Stack with Gen AI", "company": "Palle Technology", "period": "July 2026 to November 2026", "location": "Bangalore, Karnataka",
+    "highlights": "Developed interactive Power BI dashboards to analyze business data and identify key performance trends.\nPerformed data cleaning, transformation and analysis to prepare accurate datasets for reporting.\nCreated KPIs, charts and visualizations to track performance and support data-driven decisions.", "order": 1}},
+  {"model": "portfolio.project", "pk": 1, "fields": {
+    "title": "Crewconnect Service Analytics", "period": "July 2026 to August 2026",
+    "description": "Power BI dashboard tracking service delays, SLA breaches, waiting time, resolution time and technician performance, with KPIs, filters and drill-downs.",
+    "tech": "Power BI, Django, Python, MySQL, Bootstrap", "github_url": "https://github.com/basireddysravan68-del/Crewconnect", "order": 1}},
+  {"model": "portfolio.project", "pk": 2, "fields": {
+    "title": "Diabetes Prediction Web App", "period": "October 2026 to November 2026",
+    "description": "Random Forest classifier that predicts diabetes from health inputs, served through a Flask web app with imputation and scaling in the preprocessing pipeline.",
+    "tech": "Flask, Scikit-learn, Random Forest, NumPy", "github_url": "https://github.com/basireddysravan68-del/Diabetes-Prediction", "order": 2}},
+  {"model": "portfolio.project", "pk": 3, "fields": {
+    "title": "GanAI: RAG PDF Chatbot", "period": "October 2026 to November 2026",
+    "description": "Retrieval-Augmented Generation chatbot that answers questions from PDF documents using semantic search, Hugging Face embeddings and a FAISS vector database.",
+    "tech": "LangChain, Hugging Face, FAISS, Groq, Streamlit", "github_url": "https://github.com/basireddysravan68-del/GanAI-RAG-Chatbot", "order": 3}},
+  {"model": "portfolio.project", "pk": 4, "fields": {
+    "title": "SkillSwap Web Application", "period": "August 2026 to September 2026",
+    "description": "Full-stack Django app where users create profiles and swap skills, with registration, authentication, profile management and photo uploads.",
+    "tech": "Django, Python, MySQL, Bootstrap, Pillow", "github_url": "https://github.com/basireddysravan68-del/skillswap", "order": 4}},
+  {"model": "portfolio.skillgroup", "pk": 1, "fields": {"name": "Programming and Databases", "skills": "Python, Pandas, NumPy, SQL, MySQL", "order": 1}},
+  {"model": "portfolio.skillgroup", "pk": 2, "fields": {"name": "Generative AI and ML", "skills": "LLMs, RAG, LangChain, FAISS, Hugging Face, OpenAI and Claude APIs, Prompt Engineering, Scikit-learn, Random Forest", "order": 2}},
+  {"model": "portfolio.skillgroup", "pk": 3, "fields": {"name": "Web and Frameworks", "skills": "Django, Flask, Streamlit, HTML, CSS, JavaScript, Bootstrap", "order": 3}},
+  {"model": "portfolio.skillgroup", "pk": 4, "fields": {"name": "Analytics", "skills": "Power BI, Tableau, Data Visualization, KPI Dashboards", "order": 4}},
+  {"model": "portfolio.education", "pk": 1, "fields": {"title": "B.Tech in Electronics and Communication Engineering (AI and DS)", "institution": "Vel Tech University, Chennai", "period": "2022 to 2026", "detail": "CGPA: 8.0", "order": 1}},
+  {"model": "portfolio.education", "pk": 2, "fields": {"title": "Python Full Stack with Gen AI", "institution": "Palle Technology", "period": "2026", "detail": "", "order": 2}},
+  {"model": "portfolio.education", "pk": 3, "fields": {"title": "MS Office Course", "institution": "Genius Computers", "period": "2022", "detail": "", "order": 3}}
+]
